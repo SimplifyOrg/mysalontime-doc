@@ -25,6 +25,40 @@
 
 ---
 
+## User roles and partner app access:
+
+### 1. User
+
+#### These are potential new salon owners or salon customers who logged into the partner app. These users only see terms and conditions screen.
+
+### 2. Staff
+
+**Can Access following screen**
+**Screens:**
+- Attendance
+- Bookings -> only the ones assigned to the staff
+- Tickets -> only the ones assigned to the staff
+
+### 3. Admin
+
+**Can Access following screen**
+**Screens:**
+- Attendance
+- Bookings -> All bookings
+- Tickets -> All tickets
+- Live Clients
+- Service Groups
+- WhatsApp Booking
+- Automatic Cataloging
+- Settings
+
+### 4. Super Admin
+
+**Has access to everything in owned salon**
+**Additional notes**
+- Can make/remove admins and super admins
+- Manages staff
+
 ## Core Screens
 
 ### 1. Authentication Screens
